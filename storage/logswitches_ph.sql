@@ -29,7 +29,7 @@ alter session set nls_date_format = 'MM-DD-YYYY:HH24:MI';
 ttitle left 'Online Redolog File Status' skip 2
 
 col group# format 999999
-col mb format 999
+col mb format 99999
 col status format a10
 
 select group#, bytes/1024/1024 MB, sequence#,
